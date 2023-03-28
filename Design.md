@@ -16,7 +16,7 @@ Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game 
 
 ### 2.1 Enclosure design
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/enclosure_colours_small.png" alt="Enclosure colour scheme" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/enclosure_colours_small.png" alt="Enclosure colour scheme" width="50%">
 
 Figure 2: Colours used in the construction of the mini arcade game enclosure
 
@@ -27,7 +27,7 @@ Table 1: Hex codes used to represent the enclosure colours
 | Brown             | `#8D6B3E` |
 | White             | `#FFFFFF` |
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/button_colours_small.png" alt="Button colour scheme" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/button_colours_small.png" alt="Button colour scheme" width="50%">
 
 Figure 3: Colours used for the arcade buttons
 
@@ -40,7 +40,7 @@ Table 2: Hex codes used to represent the arcade button colours
 
 ### 2.2 Smartie colours
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="50%">
 
 Figure 4: Colours used to represent the eight different Smartie colours
 
@@ -59,11 +59,11 @@ Table 3: Hex codes used to represent the Smartie colours
 
 ### 2.3 M&M colours
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/m%26m_colours.png" alt="M&M colours" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/m%26m_colours.png" alt="M&M colours" width="50%">
 
 Figure 5: Colours used to represent the six M&M colours using the Smarties colour scheme
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/m%26m_colours_official.png" alt="Official M&M colours" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/m%26m_colours_official.png" alt="Official M&M colours" width="50%">
 
 Figure 6: Colours used to represent the six M&M colours using the official M&M colour scheme
 
