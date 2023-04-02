@@ -1,4 +1,4 @@
-Smartie Sorter 3000
+[Smartie Sorter 3000](https://github.com/pieterberg/Smartie-Sorter/wiki)
 
 1. [Components](https://github.com/pieterberg/Smartie-Sorter/wiki/Components)
 2. [Design](https://github.com/pieterberg/Smartie-Sorter/wiki/Design) 
