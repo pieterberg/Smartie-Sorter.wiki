@@ -12,6 +12,8 @@ All dimensions are in millimeters (mm).
 
 ### DWG 104: Back Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG%20104%20-%20Back%20Panel.png" alt="DWG 104: Back Panel" width="100%">
+
 ### DWG 105: Top Panel
 
 ### DWG 106: Name Sign Bottom Panel
