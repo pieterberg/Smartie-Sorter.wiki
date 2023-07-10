@@ -4,6 +4,36 @@ All dimensions are in millimeters (mm).
 
 ## DWG 100: Wooden Components
 
+### DWG 101: Base Plate
+
+### DWG 102: Left Side Panel
+
+### DWG 103: Right Side Panel
+
+### DWG 104: Back Panel
+
+### DWG 105: Top Panel
+
+### DWG 106: Name Sign Bottom Panel
+
+### DWG 107: Control Panel Top
+
+### DWG 108: Control Panel Front
+
+### DWG 109: Control Panel Bottom
+
+### DWG 110: Front Panel
+
+### DWG 111: Unsorted Smarties Top Panel
+
+### DWG 112: Unsorted Smarties Back Panel
+
+### DWG 113: Sorted Smarties Top Panel
+
+### DWG 114: Top Access Panel
+
+### DWG 115: Bottom Access Panel
+
 ## DWG 200: Supports
 
 ## DWG 300: Acrylic Components
