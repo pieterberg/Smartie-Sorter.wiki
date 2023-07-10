@@ -14,13 +14,15 @@ All dimensions are in millimeters (mm).
 
 ### DWG 101: Base Plate
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_101_base_plate.png" alt="DWG 101: Base Plate" width="100%">
+
 ### DWG 102: Left Side Panel
 
 ### DWG 103: Right Side Panel
 
 ### DWG 104: Back Panel
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG%20104%20-%20Back%20Panel.png" alt="DWG 104: Back Panel" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_104_back_panel.png" alt="DWG 104: Back Panel" width="100%">
 
 ### DWG 105: Top Panel
 
