@@ -34,6 +34,8 @@ All dimensions are in millimeters (mm).
 
 ### DWG 109: Control Panel Bottom
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_109_control_panel_bottom.png" alt="DWG 109: Control Panel Bottom" width="100%">
+
 ### DWG 110: Front Panel
 
 ### DWG 111: Unsorted Smarties Top Panel
