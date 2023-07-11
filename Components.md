@@ -19,4 +19,8 @@ The technical drawings were made using the Fusion 360 files, and the drawings fo
 
 The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of all the technical drawings. 
 
-Other resources, such as PDF versions of the technical drawings and DXF files of the wooden components are also available in the components folder.
+The following resources are also available in the components folder:
+
+- PDF versions of the technical drawings
+- DXF files of the wooden components
+- Fusion 360 (.f3d) files of all components
