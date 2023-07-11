@@ -1,5 +1,6 @@
+Unless otherwise stated, all dimensions are in millimeters (mm).
 
-## DWG 100: Wooden Components
+### Table of Contents
 
 ### DWG 101: Base Plate
 
