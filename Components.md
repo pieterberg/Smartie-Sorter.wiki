@@ -1,6 +1,4 @@
-The technical drawings for all the components that make up the Smartie Sorter are provided in this section.
-
-All the components were designed and modelled in Fusion 360.
+The technical drawings for all the components that make up the Smartie Sorter are provided in this section. All the components were designed and modelled in Fusion 360.
 
 The technical drawings were made using the Fusion 360 files, and the drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
 
@@ -13,3 +11,5 @@ The technical drawings were made using the Fusion 360 files, and the drawings fo
 5. [DWG 500: Connectors](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-500-Connectors)
 6. [DWG 600: Electronics](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-600-Electronics)
 7. [DWG 700: Chocolates](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-700-Chocolates)
+
+The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of all the technical drawings.
