@@ -1,6 +1,6 @@
 Technical information for all the components that make up the Smartie Sorter are provided in this section. All the components were designed and modelled in Fusion 360.
 
-## 1. Technical drawings
+## 1. Technical Drawings
 
 The technical drawings were made using the Fusion 360 files, and the drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
 
