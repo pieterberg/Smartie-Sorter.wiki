@@ -1,3 +1,7 @@
+The wooden components are made from 6 mm MDF board.
+
+They are laser-cut to shape.
+
 Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ### Table of Contents
