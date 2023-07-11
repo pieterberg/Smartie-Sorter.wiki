@@ -12,4 +12,6 @@ The technical drawings were made using the Fusion 360 files, and the drawings fo
 6. [DWG 600: Electronics](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-600-Electronics)
 7. [DWG 700: Chocolates](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-700-Chocolates)
 
-The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of all the technical drawings.
+The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of all the technical drawings. 
+
+Other resources, such as PDF versions of the technical drawings and DXF files of the wooden components are also available in the components folder.
