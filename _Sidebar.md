@@ -8,6 +8,7 @@
     - [1.5 DWG 500: Connectors](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-500-Connectors)
     - [1.6 DWG 600: Electronics](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-600-Electronics)
     - [1.7 DWG 700: Chocolates](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-700-Chocolates)
+
 - [2. Design](https://github.com/pieterberg/Smartie-Sorter/wiki/Design) 
 - [3. Electronics](https://github.com/pieterberg/Smartie-Sorter/wiki/Electronics)
 - [4. Calibration](https://github.com/pieterberg/Smartie-Sorter/wiki/Calibration)
