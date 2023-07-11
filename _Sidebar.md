@@ -1,5 +1,3 @@
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/name_sign/name_sign.png" alt="Smartie Sorter 3000 Name Sign" width="100%">
-
 [Smartie Sorter 3000](https://github.com/pieterberg/Smartie-Sorter/wiki)
 
 - [1. Components](https://github.com/pieterberg/Smartie-Sorter/wiki/Components)
