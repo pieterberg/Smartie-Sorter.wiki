@@ -1,5 +1,7 @@
 The wooden components that make up the enclosure are made from 6 mm MDF board and are laser-cut to shape.
 
+The DXF (.dxf) files of the wooden components found in the [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder can be used for laser-cutting the components.
+
 Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ### Table of Contents
