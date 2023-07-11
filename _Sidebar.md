@@ -13,4 +13,4 @@
 - [2. Design](https://github.com/pieterberg/Smartie-Sorter/wiki/Design) 
 - [3. Electronics](https://github.com/pieterberg/Smartie-Sorter/wiki/Electronics)
 - [4. Calibration](https://github.com/pieterberg/Smartie-Sorter/wiki/Calibration)
-- Sorting Algorithm 
+- [5. Sorting Algorithm](https://github.com/pieterberg/Smartie-Sorter/wiki/Sorting-Algorithm)
