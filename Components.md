@@ -1,5 +1,8 @@
+The technical drawings for all the components that make up the Smartie Sorter are provided in this section.
 
-The drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
+All the components were designed and modelled in Fusion 360.
+
+The technical drawings were made using the Fusion 360 files, and the drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
 
 ### Component Types
 
