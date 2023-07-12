@@ -33,6 +33,8 @@ Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ## DWG 103: Right Side Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_103_right_side_panel.png" alt="DWG 103: Right Side Panel" width="100%">
+
 ## DWG 104: Back Panel
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_104_back_panel.png" alt="DWG 104: Back Panel" width="100%">
