@@ -61,6 +61,8 @@ Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ## DWG 113: Sorted Smarties Top Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_113_sorted_smarties_top_panel.png" alt="DWG 113: Sorted Smarties Top Panel" width="100%">
+
 ## DWG 114: Top Access Panel
 
 ## DWG 115: Bottom Access Panel
