@@ -53,6 +53,8 @@ Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ## DWG 111: Unsorted Smarties Top Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_111_unsorted_smarties_top_panel.png" alt="DWG 111: Unsorted Smarties Top Panel" width="100%">
+
 ## DWG 112: Unsorted Smarties Back Panel
 
 ## DWG 113: Sorted Smarties Top Panel
