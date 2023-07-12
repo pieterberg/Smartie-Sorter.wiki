@@ -41,6 +41,8 @@ Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ## DWG 106: Name Sign Bottom Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_106_name_sign_bottom_panel%20.png" alt="DWG 106: Name Sign Bottom Panel" width="100%">
+
 ## DWG 107: Control Panel Top
 
 ## DWG 108: Control Panel Front
