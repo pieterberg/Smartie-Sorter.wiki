@@ -37,6 +37,8 @@ Unless otherwise stated, all dimensions are in millimeters (mm).
 
 ## DWG 105: Top Panel
 
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/components/wooden_components/DWG_105_top_panel.png" alt="DWG 105: Top Panel" width="100%">
+
 ## DWG 106: Name Sign Bottom Panel
 
 ## DWG 107: Control Panel Top
