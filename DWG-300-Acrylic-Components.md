@@ -6,4 +6,4 @@ DWG 300: Acrylic Components
 
 ## DWG 302: Unsorted Smarties Holder
 
-## DWG 303: Sorted Smarties Holder
+## DWG 303: Sorted Smarties Collector
