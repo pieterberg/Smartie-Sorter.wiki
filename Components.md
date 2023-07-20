@@ -23,4 +23,3 @@ The following resources are also available in the components folder:
 
 - PDF versions of the technical drawings
 - DXF (.dxf) files of the wooden components
-- Fusion 360 (.f3d) files of all components
