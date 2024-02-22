@@ -8,7 +8,7 @@
 
 ## 1. Name sign
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/name_sign/name_sign.png" alt="Smartie Sorter 3000 Name Sign" width="100%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/name_sign/name_sign.png" width="100%">
 
 Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game enclosure
 
@@ -16,9 +16,9 @@ Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game 
 
 ### 2.1 Enclosure design
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/enclosure_colours_small.png" alt="Enclosure colour scheme" width="70%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/enclosure_colours.png" alt="Enclosure colour scheme" width="70%">
 
-Figure 2: Colours used in the construction of the mini arcade game enclosure
+Figure 1: Colours used in the construction of the mini arcade game enclosure
 
 Table 1: Hex codes used to represent the enclosure colours
 
@@ -27,9 +27,9 @@ Table 1: Hex codes used to represent the enclosure colours
 | Brown             | `#8D6B3E` |
 | White             | `#FFFFFF` |
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/button_colours_small.png" alt="Button colour scheme" width="70%">
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/button_colours.png" alt="Button colour scheme" width="70%">
 
-Figure 3: Colours used for the arcade buttons
+Figure 2: Colours used for the arcade buttons
 
 Table 2: Hex codes used to represent the arcade button colours
 
@@ -40,9 +40,11 @@ Table 2: Hex codes used to represent the arcade button colours
 
 ### 2.2 Smartie colours
 
-<img src="https://github.com/pieterberg/Smartie-Sorter/blob/enclosure_design/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="70%">
+There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented below:
 
-Figure 4: Colours used to represent the eight different Smartie colours
+<img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="70%">
+
+Figure 3: Colours used to represent the eight different Smartie colours
 
 Table 3: Hex codes used to represent the Smartie colours
 
