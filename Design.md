@@ -99,3 +99,9 @@ Table 4: Hex codes used to represent the official M&M colours
 | Green                | `#25B44B` |
 | Blue                 | `#265EAB` |
 | Brown                | `#6E4F30` |
+
+## 3. Sorting locations
+
+### 3.1. Smartie locations
+
+### 3.2. M&M locations
