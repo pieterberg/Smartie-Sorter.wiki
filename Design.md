@@ -27,9 +27,15 @@ Table 1: Hex codes used to represent the enclosure colours
 | Brown             | `#8D6B3E` |
 | White             | `#FFFFFF` |
 
+### 2.2 Arcade buttons
+
+The Smartie Sorter uses three Sanwa arcade buttons to control the sorting process: one light-blue arcade button to control the lighting, and two white arcade buttons to control the start and stop of the colour sorting process. Figure 3 below provides the colour scheme of the arcade buttons.
+
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/button_colours.png" alt="Button colour scheme" width="70%">
 
 Figure 3: Colours used for the arcade buttons
+
+The hex codes of the arcade button colour scheme presented in Figure 3 are provided in Table 2.
 
 Table 2: Hex codes used to represent the arcade button colours
 
