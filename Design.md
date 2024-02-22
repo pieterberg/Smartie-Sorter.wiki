@@ -20,7 +20,7 @@ All colour schemes were designed using Affinity Designer, and all renders were m
 
 ### 1.1. Digital file
 
-The "Smartie Sorter 3000" name sign placed at the top of the mini arcade-game enclosure is presented in Figure 1. The name sign has eight slanted stripes corresponding to the eight Smartie colours, presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS3200 colour sensor that the Smartie Sorter uses to determine the Smartie and M&M colours.
+The "Smartie Sorter 3000" name sign placed at the top of the mini arcade-game enclosure is presented in Figure 1. The name sign has 8 slanted stripes corresponding to the 8 Smartie colours, presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS3200 colour sensor that the Smartie Sorter uses to determine the Smartie and M&M colours.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/name_sign/name_sign.png" width="100%">
 
@@ -80,15 +80,15 @@ Figure 5: The Smartie Sorter's arcade button mapping
 
 ### 2.3. Smartie colours
 
-There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented in Figure 6 below:
+There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The colour scheme used by this project to represent the 8 different Smartie colours is presented in Figure 6.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="70%">
 
-Figure 6: Colours used to represent the eight different Smartie colours
+Figure 6: The Smartie chocolates' colour scheme
 
-The hex codes for the Smartie colour scheme used by this project presented in Figure 6 are provided in Table 3.
+The hex codes used to represent the Smartie chocolates are provided in Table 3.
 
-Table 3: Hex codes used to represent the Smartie colours
+Table 3: Hex codes for the Smartie chocolates' colour scheme
 
 | Smartie Colours |  Hex code |
 |-----------------|:---------:|
