@@ -10,9 +10,13 @@ All design documents were made using Affinity Designer
 
 ## 1. Name sign
 
+The name sign used at the top of the Smartie Sorter is presented below in Figure 1. The name sign has eight slanted stripes corresponding to the eight smartie colours presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS 3200 colour sensor used to determine the Smarti e colours.
+
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/name_sign/name_sign.png" width="100%">
 
 Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game enclosure
+
+The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) documentation folder contains both a .png version of the file as well as an .svg version.
 
 ## 2. Colour scheme
 
@@ -50,7 +54,7 @@ Table 2: Hex codes used to represent the arcade button colours
 | Blue                  | `#07AEE9` |
 | White                 | `#FFFFFF` |
 
-### 2.2 Smartie colours
+### 2.3 Smartie colours
 
 There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented in Figure 4 below:
 
@@ -73,7 +77,7 @@ Table 3: Hex codes used to represent the Smartie colours
 | Pink            | `#E599FF` |
 | Brown           | `#A5703F` |
 
-### 2.3 M&M colours
+### 2.4 M&M colours
 
 There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented in Figure 5 below:
 
