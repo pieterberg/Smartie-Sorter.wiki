@@ -16,9 +16,13 @@ Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game 
 
 ### 2.1 Enclosure design
 
+The Smartie Sorter's mini arcade-game enclosure was painted using white and brown Rust-Oleum spraypaint. Figure 2 presents the colour scheme used to paint the enclosure.
+
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/enclosure_colours.png" alt="Enclosure colour scheme" width="70%">
 
 Figure 2: Colours used in the construction of the mini arcade game enclosure
+
+Table 1 provies the hex codes of the enclosure design colour scheme presented in Figure 2.
 
 Table 1: Hex codes used to represent the enclosure colours
 
