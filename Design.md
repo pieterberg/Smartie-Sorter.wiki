@@ -30,7 +30,7 @@ Figure 1: "Smartie Sorter 3000" name sign used at the top of the mini arcade-gam
 
 The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) folder contains both a .png version and an .svg version of the "Smartie Sorter 3000" name sign.
 
-### 1.2. Enlcosure placement
+### 1.2. Enclosure placement
 
 The "Smartie Sorter 3000" name sign was printed on a 270 mm x 55 mm vinyl sticker and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The placement of the "Smartie Sorter 3000" name sign is shown in Figure 2.
 
@@ -44,7 +44,7 @@ The colour schemes and hex codes used for the mini arcade-game enclosure, arcade
 
 ### 2.1. Enclosure design
 
-The Smartie Sorter's mini arcade-game enclosure has a brown and white colour scheme, and was painted using brown and white Rust-Oleum spraypaint. The colour scheme used for the enclosure is presented in Figure 3.
+The Smartie Sorter's mini arcade-game enclosure has a brown and white colour scheme, and was painted using brown and white Rust-Oleum spray paint. The colour scheme used for the enclosure is presented in Figure 3.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/enclosure_colours.png" alt="Enclosure colour scheme" width="70%">
 
@@ -136,7 +136,7 @@ The locations of the sorted Smarties in the Sorted Smarties Collector component 
 
 ---------------------------- Sorted Smartie Positions ----------------------------
 
-Figure 8: Sorted Smarties locations
+Figure 8: Sorted Smartie locations
 
 ### 3.2. M&M locations
 
