@@ -38,6 +38,8 @@ Figure 2: "Smartie Sorter 3000" name sign placement
 
 ## 2. Colour scheme
 
+The colour schemes and hex codes used for the mini arcade-game enclosure, arcade-game buttons, Smartie chocolates, and M&M chocolates are provided in this section.
+
 ### 2.1. Enclosure design
 
 The Smartie Sorter's mini arcade-game enclosure has a brown and white colour scheme, and was painted using brown and white Rust-Oleum spraypaint. The colour scheme used for the enclosure is presented in Figure 3.
@@ -103,15 +105,15 @@ Table 3: Hex codes for the Smartie chocolates' colour scheme
 
 ### 2.4. M&M colours
 
-There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented in Figure 7 below:
+There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official colour scheme used to represent the different M&M colours is presented in Figure 7.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/colour_scheme/m_and_m_colours.png" alt="M&M colours" width="70%">
 
-Figure 7: Colours used to represent the six M&M colours using the official M&M colour scheme
+Figure 7: The official M&M colour scheme
 
-The hex codes for the official M&M colour scheme presented in Figure 7 are provided in Table 4.
+The hex codes used in official M&M colour scheme are provided in Table 4.
 
-Table 4: Hex codes used to represent the official M&M colours
+Table 4: Hex codes for the official M&M colour scheme
 
 | Official M&M Colours |  Hex code |
 |----------------------|:---------:|
