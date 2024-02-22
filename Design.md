@@ -128,18 +128,20 @@ Table 4: Hex codes for the official M&M colour scheme
 
 ## 3. Sorting locations
 
-Once sorted, the Smarties and M&M's are transferred to the Sorted Smarties Collector component. The sorted positions of the Smarties and M&M's are presented in this section.
+Once sorted, the Smarties and M&M's are transferred to the acrylic Sorted Smarties Collector component. The sorted positions of the Smarties and M&M's are presented in this section.
 
 ### 3.1. Smartie locations
 
-The locations of the sorted Smarties are similar to their locations presented in the Smartie Colour Scheme image shown in Figure 5. Their sorted locations are shown below in Figure 8.
+The locations of the sorted Smarties in the Sorted Smarties Collector component are similar to their locations in the Smartie chocolates' colour scheme that was presented in Figure 6. The locations of the sorted Smarties in the Sorted Smarties Collector component are shown in Figure 8.
 
+---------------------------- Sorted Smartie Positions ----------------------------
 
 Figure 8: Sorted Smarties locations
 
 ### 3.2. M&M locations
 
-The locations of the sorted M&M's are similar to their locations presented in the official M&M colour scheme image shown in Figure 6. Their sorted locations are shown below in Figure 9. Since there are only 6 M&M colours, the final two collector locations are not used when sorting M&M's.
+The locations of the sorted M&M's in the Sorted Smarties Collector component are similar to their locations in the official M&M colour scheme that was presented in Figure 7. The locations of the sorted M&M's in the Sorted Smarties Collector component are shown in Figure 9. Since there are only 6 M&M colours, the final two locations in the Sorted Smarties Collector component are not used when sorting M&M's.
 
+---------------------------- Sorted M&M Positions ----------------------------
 
 Figure 9: Sorted M&M locations
