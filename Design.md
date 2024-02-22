@@ -1,3 +1,5 @@
+All design documents were made using Affinity Designer
+
 ### Table of Contents
 
 - [1. Name sign](#1-name-sign)
