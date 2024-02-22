@@ -20,13 +20,13 @@ All colour schemes were designed using Affinity Designer, and all renders were m
 
 ### 1.1. Digital file
 
-The name sign used at the top of the Smartie Sorter is presented below in Figure 1. The name sign has eight slanted stripes corresponding to the eight smartie colours presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS 3200 colour sensor used to determine the Smartie colours.
+The "Smartie Sorter 3000" name sign placed at the top of the mini arcade-game enclosure is presented in Figure 1. The name sign has eight slanted stripes corresponding to the eight Smartie colours, presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS3200 colour sensor that the Smartie Sorter uses to determine the Smartie and M&M colours.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/name_sign/name_sign.png" width="100%">
 
-Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game enclosure
+Figure 1: "Smartie Sorter 3000" name sign used at the top of the mini arcade-game enclosure
 
-The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) documentation folder contains both a .png version of the file as well as an .svg version.
+The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) folder contains both a .png version and a .svg version of the "Smartie Sorter 3000" name sign.
 
 ### 1.2. Enlcosure placement
 
@@ -34,7 +34,7 @@ The name sign was printed as a mm x mm vinyl sticker and placed at the top of th
 
 
 
-Figure 2: Name sign placement
+Figure 2: "Smartie Sorter 3000" name sign placement
 
 ## 2. Colour scheme
 
