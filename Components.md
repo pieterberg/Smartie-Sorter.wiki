@@ -1,6 +1,45 @@
 Technical information for all the components that make up the Smartie Sorter are provided in this section. All the components were designed and modelled in Fusion 360.
 
-## 1. Technical drawings
+## 1. Components 
+
+The mini arcade game enclosure and Smartie sorting functionality were designed in Fusion 360. 
+
+The physical components used for this project were either laser cut or 3D printed.
+
+The wooden components were laser cut from:
+
+- 6 mm MDF
+
+And the acrylic components were laser cut from either:
+
+- 3 mm transparent acrylic
+- or 6 mm transparent acrylic
+
+The 3D printed components were printed using a Zortrax M300 3D printer. The components were printed using:
+
+- White PLA filament
+
+### 1.2. Fusion 360 project
+
+The Fusion 360 project contains the following folder structure:
+
+```
+.
+|__ Smartie Sorter 3000
+    |__ Assemblies
+    |__ Components
+        |__ 3D Printed Components
+        |__ Acrylic Components
+        |__ Chocolates
+        |__ Connectors
+        |__ Electronics
+        |__ Supports
+        |__ Wooden Components
+```
+
+The main `Smartie Sorter 3000` project folder contains the final Smartie Sorter assembly. The `assemblies` folder contains the Smartie Colour Detection and Smartie Sorting Mechanism assemblies.
+
+## 2. Technical drawings
 
 The technical drawings were made using the Fusion 360 files, and the drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
 
@@ -15,7 +54,7 @@ The technical drawings were made using the Fusion 360 files, and the drawings fo
 7. [DWG 700: Chocolates](https://github.com/pieterberg/Smartie-Sorter/wiki/DWG-700-Chocolates)
 
 
-## 2. Other resources
+## 3. Other resources
 
 The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of the technical drawings. 
 
