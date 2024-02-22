@@ -12,7 +12,7 @@ All design documents were made using Affinity Designer
 
 ### 1.1. Digital file
 
-The name sign used at the top of the Smartie Sorter is presented below in Figure 1. The name sign has eight slanted stripes corresponding to the eight smartie colours presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS 3200 colour sensor used to determine the Smarti e colours.
+The name sign used at the top of the Smartie Sorter is presented below in Figure 1. The name sign has eight slanted stripes corresponding to the eight smartie colours presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS 3200 colour sensor used to determine the Smartie colours.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/name_sign/name_sign.png" width="100%">
 
@@ -24,13 +24,13 @@ The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/
 
 ### 2.1. Enclosure design
 
-The Smartie Sorter's mini arcade-game enclosure was painted using white and brown Rust-Oleum spraypaint. Figure 2 presents the colour scheme used to paint the enclosure.
+The Smartie Sorter's mini arcade-game enclosure was painted using white and brown Rust-Oleum spraypaint. Figure 3 presents the colour scheme used to paint the enclosure.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/enclosure_colours.png" alt="Enclosure colour scheme" width="70%">
 
-Figure 2: Colours used in the construction of the mini arcade game enclosure
+Figure 3: Colours used in the construction of the mini arcade game enclosure
 
-Table 1 provies the hex codes of the enclosure design colour scheme presented in Figure 2.
+Table 1 provies the hex codes of the enclosure design colour scheme presented in Figure 3.
 
 Table 1: Hex codes used to represent the enclosure colours
 
@@ -41,13 +41,13 @@ Table 1: Hex codes used to represent the enclosure colours
 
 ### 2.2. Arcade buttons
 
-The Smartie Sorter uses three Sanwa arcade buttons to control the sorting process: one light-blue arcade button to control the lighting, and two white arcade buttons to control the start and stop of the colour sorting process. Figure 3 below provides the colour scheme of the arcade buttons.
+The Smartie Sorter uses three Sanwa arcade buttons to control the sorting process: one light-blue arcade button to control the lighting, and two white arcade buttons to control the start and stop of the colour sorting process. Figure 4 below provides the colour scheme of the arcade buttons.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/button_colours.png" alt="Button colour scheme" width="70%">
 
-Figure 3: Colours used for the arcade buttons
+Figure 4: Colours used for the arcade buttons
 
-The hex codes of the arcade button colour scheme presented in Figure 3 are provided in Table 2.
+The hex codes of the arcade button colour scheme presented in Figure 4 are provided in Table 2.
 
 Table 2: Hex codes used to represent the arcade button colours
 
@@ -58,13 +58,13 @@ Table 2: Hex codes used to represent the arcade button colours
 
 ### 2.3. Smartie colours
 
-There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented in Figure 4 below:
+There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented in Figure 5 below:
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="70%">
 
-Figure 4: Colours used to represent the eight different Smartie colours
+Figure 5: Colours used to represent the eight different Smartie colours
 
-The hex codes for the Smartie colour scheme used by this project presented in Figure 4 are provided in Table 3.
+The hex codes for the Smartie colour scheme used by this project presented in Figure 5 are provided in Table 3.
 
 Table 3: Hex codes used to represent the Smartie colours
 
@@ -81,13 +81,13 @@ Table 3: Hex codes used to represent the Smartie colours
 
 ### 2.4. M&M colours
 
-There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented in Figure 5 below:
+There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented in Figure 6 below:
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/colour_scheme/m_and_m_colours.png" alt="M&M colours" width="70%">
 
-Figure 5: Colours used to represent the six M&M colours using the official M&M colour scheme
+Figure 6: Colours used to represent the six M&M colours using the official M&M colour scheme
 
-The hex codes for the official M&M colour scheme presented in Figure 5 are provided in Table 4.
+The hex codes for the official M&M colour scheme presented in Figure 6 are provided in Table 4.
 
 Table 4: Hex codes used to represent the official M&M colours
 
