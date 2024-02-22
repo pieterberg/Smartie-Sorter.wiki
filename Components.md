@@ -19,7 +19,16 @@ The 3D printed components were printed using a Zortrax M300 3D printer. The comp
 
 - White PLA filament
 
-### 1.2. Fusion 360 project
+## 2. Other resources
+
+The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of the technical drawings. 
+
+The following resources are also available in the components folder:
+
+- PDF versions of the technical drawings
+- DXF (.dxf) files of the wooden components
+
+## 3. Folder Structure
 
 The Fusion 360 project contains the following folder structure:
 
@@ -38,19 +47,3 @@ The Fusion 360 project contains the following folder structure:
 ```
 
 The main `Smartie Sorter 3000` project folder contains the final Smartie Sorter assembly. The `assemblies` folder contains the Smartie Colour Detection and Smartie Sorting Mechanism assemblies.
-
-## 2. Technical drawings
-
-The technical drawings were made using the Fusion 360 files, and the drawings follow the naming convention of DWG XYY, where X is the component type number and YY is the component number.
-
-### 1.1 Component types
-
-
-## 3. Other resources
-
-The [components](https://github.com/pieterberg/Smartie-Sorter/tree/enclosure_design/documentation/components) folder contains the images of the technical drawings. 
-
-The following resources are also available in the components folder:
-
-- PDF versions of the technical drawings
-- DXF (.dxf) files of the wooden components
