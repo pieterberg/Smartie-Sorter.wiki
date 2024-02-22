@@ -1,12 +1,20 @@
-All design documents were made using Affinity Designer. All renders were made using Autodesk Fusion 360.
+The design aspects of the Smartie Sorter 3000 are presented here. First, Section 1 looks at the "Smartie Sorter 3000" logo and name sign used for the design. Then, Section 2 looks at the colour schemes used for the mini arcade-game enclosure, the arcade-game buttons, and the Smartie and M&M chocolates. Finally, Section 3 looks at the sorting locations once the colours of the Smarties and M&M's have been determined.
+
+All colour schemes were designed using Affinity Designer, and all renders were made using Fusion 360.
 
 ### Table of Contents
 
 - [1. Name sign](#1-name-sign)
+  - [1.1. Digital file](#11-digital-file)
+  - [1.2. Enlcosure placement](#12-enlcosure-placement)
 - [2. Colour scheme](#2-colour-scheme)
-  - [2.1 Enclosure design](#21-enclosure-design)
-  - [2.2 Smartie colours](#22-smartie-colours)
-  - [2.3 M\&M colours](#23-mm-colours)
+  - [2.1. Enclosure design](#21-enclosure-design)
+  - [2.2. Arcade buttons](#22-arcade-buttons)
+  - [2.3. Smartie colours](#23-smartie-colours)
+  - [2.4. M\&M colours](#24-mm-colours)
+- [3. Sorting locations](#3-sorting-locations)
+  - [3.1. Smartie locations](#31-smartie-locations)
+  - [3.2. M\&M locations](#32-mm-locations)
 
 ## 1. Name sign
 
