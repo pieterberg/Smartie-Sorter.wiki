@@ -1,4 +1,4 @@
-All design documents were made using Affinity Designer
+All design documents were made using Affinity Designer. All renders were made using Autodesk Fusion 360.
 
 ### Table of Contents
 
