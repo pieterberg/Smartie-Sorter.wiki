@@ -1,4 +1,4 @@
-The design aspects of the Smartie Sorter 3000 are presented here. First, Section 1 looks at the "Smartie Sorter 3000" logo and name sign used for the design. Then, Section 2 looks at the colour schemes used for the mini arcade-game enclosure, the arcade-game buttons, and the Smartie and M&M chocolates. Finally, Section 3 looks at the sorting locations once the colours of the Smarties and M&M's have been determined.
+The design aspects of the Smartie Sorter 3000 are presented here. First, Section 1 looks at the "Smartie Sorter 3000" logo and name sign used for the design. Then, Section 2 looks at the colour schemes used for the mini arcade-game enclosure, the arcade-game buttons, and the Smartie chocolates and M&M chocolates. Finally, Section 3 looks at the sorting locations once the colours of the Smarties and M&M's have been determined.
 
 All colour schemes were designed using Affinity Designer, and all renders were made using Fusion 360.
 
@@ -18,6 +18,8 @@ All colour schemes were designed using Affinity Designer, and all renders were m
 
 ## 1. Name sign
 
+The documentation for the "Smartie Sorter 3000" name sign used in this project is provided in this section.
+
 ### 1.1. Digital file
 
 The "Smartie Sorter 3000" name sign placed at the top of the mini arcade-game enclosure is presented in Figure 1. The name sign has 8 slanted stripes corresponding to the 8 Smartie colours, presented in Section 2.3. The name "Smartie Sorter 3000" comes from the TCS3200 colour sensor that the Smartie Sorter uses to determine the Smartie and M&M colours.
@@ -26,11 +28,11 @@ The "Smartie Sorter 3000" name sign placed at the top of the mini arcade-game en
 
 Figure 1: "Smartie Sorter 3000" name sign used at the top of the mini arcade-game enclosure
 
-The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) folder contains both a .png version and a .svg version of the "Smartie Sorter 3000" name sign.
+The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) folder contains both a .png version and an .svg version of the "Smartie Sorter 3000" name sign.
 
 ### 1.2. Enlcosure placement
 
-The "Smartie Sorter 3000" name sign was printed as a 270 mm x 55 mm and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The placement of the "Smartie Sorter 3000" name sign is shown in Figure 2.
+The "Smartie Sorter 3000" name sign was printed on a 270 mm x 55 mm vinyl sticker and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The placement of the "Smartie Sorter 3000" name sign is shown in Figure 2.
 
 ---------------------------- Name Sign Placement ----------------------------
 
