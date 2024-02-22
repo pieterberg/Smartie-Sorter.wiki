@@ -30,9 +30,9 @@ The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/
 
 ### 1.2. Enlcosure placement
 
-The name sign was printed as a mm x mm vinyl sticker and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The palcement of the name sign is shown in Figure 2 below.
+The "Smartie Sorter 3000" name sign was printed as a 270 mm x 55 mm and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The placement of the "Smartie Sorter 3000" name sign is shown in Figure 2.
 
-
+---------------------------- Name Sign Placement ----------------------------
 
 Figure 2: "Smartie Sorter 3000" name sign placement
 
@@ -40,15 +40,15 @@ Figure 2: "Smartie Sorter 3000" name sign placement
 
 ### 2.1. Enclosure design
 
-The Smartie Sorter's mini arcade-game enclosure was painted using white and brown Rust-Oleum spraypaint. Figure 3 presents the colour scheme used to paint the enclosure.
+The Smartie Sorter's mini arcade-game enclosure has a brown and white colour scheme, and was painted using brown and white Rust-Oleum spraypaint. The colour scheme used for the enclosure is presented in Figure 3.
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/enclosure_colours.png" alt="Enclosure colour scheme" width="70%">
 
-Figure 3: Colours used in the construction of the mini arcade game enclosure
+Figure 3: Mini arcade-game enclosure colour scheme
 
-Table 1 provies the hex codes of the enclosure design colour scheme presented in Figure 3.
+The hex codes used for the enclosure colour scheme are provided in Table 1.
 
-Table 1: Hex codes used to represent the enclosure colours
+Table 1: Hex codes for the enclosure colour scheme
 
 | Enclosure Colours |  Hex code |
 |-------------------|:---------:|
