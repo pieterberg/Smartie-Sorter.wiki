@@ -50,11 +50,13 @@ Table 2: Hex codes used to represent the arcade button colours
 
 ### 2.2 Smartie colours
 
-There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented below:
+There are 8 different Smartie colours, namely: red, orange, yellow, green, blue, mauve, pink, and brown. The hex codes used by this project to represent the different Smartie colours are presented in Figure 4 below:
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/main/documentation/design/colour_scheme/smartie_colours.png" alt="Smartie colours" width="70%">
 
 Figure 4: Colours used to represent the eight different Smartie colours
+
+The hex codes for the Smartie colour scheme used by this project presented in Figure 4 are provided in Table 3.
 
 Table 3: Hex codes used to represent the Smartie colours
 
@@ -71,11 +73,13 @@ Table 3: Hex codes used to represent the Smartie colours
 
 ### 2.3 M&M colours
 
-There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented below:
+There are 6 different M&M colours, namely: red, orange, yellow, green, blue, and brown. The official hex codes used to represent the different M&M colours are presented in Figure 5 below:
 
 <img src="https://github.com/pieterberg/Smartie-Sorter/blob/documentation/documentation/design/colour_scheme/m_and_m_colours.png" alt="M&M colours" width="70%">
 
 Figure 5: Colours used to represent the six M&M colours using the official M&M colour scheme
+
+The hex codes for the official M&M colour scheme presented in Figure 5 are provided in Table 4.
 
 Table 4: Hex codes used to represent the official M&M colours
 
