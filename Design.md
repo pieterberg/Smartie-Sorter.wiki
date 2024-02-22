@@ -20,6 +20,14 @@ Figure 1: Smartie Sorter 3000 name sign used at the top of the mini arcade game 
 
 The [name sign](https://github.com/pieterberg/Smartie-Sorter/tree/documentation/documentation/design/name_sign) documentation folder contains both a .png version of the file as well as an .svg version.
 
+### 1.2. Enlcosure placement
+
+The name sign was printed as a mm x mm vinyl sticker and placed at the top of the mini arcade-game enclosure, on top of the 6 mm transparent acrylic Name Sign component. The name sign is backlit using the 12 V LED strips present in the top-section of the mini arcade-game enclosure. The palcement of the name sign is shown in Figure 2 below.
+
+
+
+Figure 2: Name sign placement
+
 ## 2. Colour scheme
 
 ### 2.1. Enclosure design
