@@ -1,1 +1,1 @@
-Welcome to the Smartie-Sorter wiki!
+Smartie Sorter wiki
